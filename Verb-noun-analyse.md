@@ -13,3 +13,7 @@
 | Tempratur                   |                       | Se sensor        |
 | CO2 sensor                  |                       | Se akturator     |
 | CO2 niveau                  |                       | Mål CO2 og temp  |
+
+![](https://cdn.discordapp.com/attachments/764177095009239061/778545278700486656/unknown.png)
+![](https://cdn.discordapp.com/attachments/764177095009239061/778545122827567114/unknown.png)
+
